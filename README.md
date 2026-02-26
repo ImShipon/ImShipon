@@ -11,7 +11,7 @@
 <hr>
     <div style="background-color: #f8f9fa; padding: 20px; margin: 20px 0; border-radius: 10px;">
     <h2 style="color: #0e75b6;">👤 About Me</h2>
-        <strong>I'm a developer who loves blending code with creativity. I enjoy working with PHP and JavaScript, whether I'm building Telegram bots or experimenting with interactive 3D web environments using Three.js. Beyond coding, I'm deeply passionate about AI prompt engineering, digital storytelling, and creating engaging content for my YouTube channels like <em>ShiponToon</em> and <em>Mirror True Crime</em>. When I'm offline, I'm usually catching up on anime like Jujutsu Kaisen and Dragon Ball!</strong>
+        <strong>I'm a developer who loves blending code with creativity. I'm deeply passionate about AI prompt engineering, digital storytelling, and creating engaging content for my YouTube channels like <em>ShiponToon</em>. Also Create Ai Generate Video When I'm offline, I'm usually catching up on anime like Jujutsu Kaisen and Dragon Ball!</strong>
     </div>
 <br/>
 <hr>
